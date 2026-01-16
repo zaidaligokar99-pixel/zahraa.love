@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى زهرايتي</title>
+    <style>
+        body {
+            margin: 0; padding: 0; height: 100vh;
+            display: flex; justify-content: center; align-items: center;
+            background: linear-gradient(135deg, #ffe9e9 0%, #ffffff 100%);
+            font-family: sans-serif; text-align: center; overflow: hidden;
+        }
+        .container {
+            background: white; padding: 30px; border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 77, 77, 0.2);
+            width: 85%; max-width: 400px;
+        }
+        h1 { color: #ff4d4d; font-size: 22px; margin-bottom: 20px; }
+        #message-box {
+            min-height: 100px; color: #444; font-size: 20px;
+            line-height: 1.6; margin-bottom: 25px; font-weight: bold;
+            transition: opacity 0.3s;
+        }
+        button {
+            background-color: #ff4d4d; color: white; border: none;
+            padding: 15px 35px; font-size: 18px; border-radius: 50px;
+            cursor: pointer; box-shadow: 0 4px 15px rgba(255, 77, 77, 0.3);
+        }
+        .heart { color: #ff4d4d; font-size: 60px; animation: beat 0.8s infinite alternate; }
+        @keyframes beat { to { transform: scale(1.2); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heart">❤️</div>
+        <h1>دوسي هنا يا دوده</h1>
+        <div id="message-box">أحبج ننه مالتي...</div>
+        <button onclick="showLove()">هلوز</button>
+    </div>
+    <script>
+        const messages = [
+            "اموت عليج زهرايتي",
+            "اعشقج ملاكي",
+            "اموت على وجهج المثالي",
+            "أحب كل تفاصيلج",
+            "أحبج ننه مالتي",
+            "اموت بعيونج الحلوات",
+            "نعلعلا بوتن",
+            "احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج احبج",
+            "أنتِ دنيتي كلها"
+        ];
+        
+        function showLove() {
+            const box = document.getElementById('message-box');
+            const random = Math.floor(Math.random() * messages.length);
+            box.style.opacity = 0;
+            setTimeout(() => {
+                box.innerText = messages[random];
+                box.style.opacity = 1;
+            }, 200);
+        }
+    </script>
+</body>
+</html>
